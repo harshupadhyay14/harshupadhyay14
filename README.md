@@ -23,7 +23,7 @@ harsh = {
     "education"  : "B.Tech CSE @ HCST Mathura (2022–2026)",
     "focus"      : ["LLM Engineering", "RAG Systems", "Full-Stack ML"],
     "internships": ["Aimerz.ai via Mentormind (ML)", "India Space Lab (AI/ML)"],
-    "currently"  : "Building AI-powered products & seeking 2026 roles",
+    "currently"  : "Actively seeking SDE / MLE / AI roles",
     "contact"    : "harshupadhyay1414@gmail.com"
 }
 ```

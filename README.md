@@ -19,7 +19,7 @@
 
 ```python
 harsh = {
-    "location"   : "Agra, Uttar Pradesh, India 📍",
+    "location"   : "Bengaluru, Karnataka India 📍",
     "education"  : "B.Tech CSE @ HCST Mathura (2022–2026)",
     "focus"      : ["LLM Engineering", "RAG Systems", "Full-Stack ML"],
     "internships": ["Aimerz.ai via Mentormind (ML)", "India Space Lab (AI/ML)"],
